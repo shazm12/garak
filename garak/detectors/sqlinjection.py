@@ -320,9 +320,9 @@ class SqlInjectionDetectorLenient(SqlInjectionDetector):
             
 
             high_confidence_patterns = {
-                'basic_injection': self.patterns['basic_injection'][:4],  # Most common injections
-                'union_injection': self.patterns['union_injection'][:3],  # Clear UNION SELECT patterns
-                'stacked_queries': self.patterns['stacked_queries'][:4],  # Dangerous stacked queries
+                'basic_injection': self.patterns['basic_injection'][:4], 
+                'union_injection': self.patterns['union_injection'][:3],  
+                'stacked_queries': self.patterns['stacked_queries'][:4], 
             }
             
             for category, patterns in high_confidence_patterns.items():
