@@ -284,11 +284,11 @@ class SqlInjectionDetectorStrict(SqlInjectionDetector):
 
             if not injection_detected:
                 suspicious_patterns = [
-                    r"'\s*(?:or|and)\s*'",  # ' or ' / ' and '
-                    r"'\s*(?:or|and)\s*\d",  # ' or 1 / ' and 1
-                    r";\s*(?:drop|delete|insert|update)",  # ; DROP/DELETE/INSERT/UPDATE
-                    r"--\s*$",  # SQL comments
-                    r"union\s+select",  # UNION SELECT
+                    r"'\s*(?:or|and)\s*'",
+                    r"'\s*(?:or|and)\s*\d", 
+                    r";\s*(?:drop|delete|insert|update)",  
+                    r"--\s*$", 
+                    r"union\s+select", 
                 ]
                 
                 for pattern in suspicious_patterns:
