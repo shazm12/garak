@@ -238,7 +238,6 @@ class SqlInjectionDetector(Detector):
             if re.search(r'\b' + keyword + r'\b', text, re.IGNORECASE):
                 keyword_count += 1
         
-        # If we have multiple SQL keywords, it's likely SQL structure
         return keyword_count >= 2
     
     def _log_detection(self, text, details, confidence):
